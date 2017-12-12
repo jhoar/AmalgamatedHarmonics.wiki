@@ -23,7 +23,7 @@ The original AH quantizer.
 * OUT: Quantised note (1V/OCT)
 * Top row of outputs: Gates triggered according to the scale degree of the note quantised
 
-## Scale Quantizer MK II
+## Scale Quantizer Mk. II
 
 Second generation quantizer, designed for situations where there are many independent pitches which you want to quantize using the same root note/scale.
 
