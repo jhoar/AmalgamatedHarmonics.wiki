@@ -1,5 +1,3 @@
-## Arpeggiator
-
 Need some more predictable variety in your patches? Why not try the Arpeggiator from Amalgamated Harmonics? Guaranteed 17.5% more music per hour.
 
 How it is (supposed to) work is the following:
