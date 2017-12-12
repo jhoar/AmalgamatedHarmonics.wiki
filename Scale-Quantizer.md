@@ -1,5 +1,3 @@
-## Scale Quantiser
-
 Scared by the anarchy of unconstrained tone? Want to come back to that familiar octave of your youth? Here at Amalgamated Harmonics, our engineers and scientists provide the best possible set of semitones, fresh from the laboratory. 
 
 * V/OCT: Input pitch, in 1V/OCT
