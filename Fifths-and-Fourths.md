@@ -1,0 +1,9 @@
+This module is an implementation of the Circle of Fifths, intended to help drive the Progress and Scale Quantizer modules.
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/54.jpg|alt=Fifths and Fourths]]
+
+The module has a ROOT and MODE input and dials, and output the ROOT and MODE to drive other modules such as the Progress and Scale Quantizer modules.
+
+The selected root note and module are displayed above; the base note in the circle of fifths is shown in red.
+
+At the top of the module are the ROTL (ROTate Left) and ROTR (ROTate Right) inputs; when the module receives an trigger on these inputs, the current position on the circle is moved left (anticlockwise) or right (clockwise) and the ROOT output changes accordingly. If a trigger in received in both the ROTL and ROTR inputs, the position is reset to the base position.
