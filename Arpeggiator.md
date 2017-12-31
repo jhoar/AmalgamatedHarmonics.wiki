@@ -1,5 +1,7 @@
 Need some more predictable variety in your patches? Why not try the Arpeggiator from Amalgamated Harmonics? Guaranteed 17.5% more music per hour.
 
+This module is a great companion to the Progress chord sequencer.
+
 An overview of how this module works:
 
 * The Arpeggiator plays a sequence, composed on 1 or more arpeggios, each arpeggio consisting of up to 6 notes.
