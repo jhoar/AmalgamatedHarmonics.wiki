@@ -6,21 +6,21 @@ Second generation quantizer, designed for situations where there are many indepe
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/quant2.jpg|alt=Scale Quantizer Mk 2]]
 
-* Top row of input and outputs. Independent inputs and corresponding quantized outputs. (1V/OCT)
+* Top row of input and outputs. Independent inputs and corresponding quantized outputs. (1V/OCT). Each has an trimpot that pitch shifts the output up to 3 whole octave, up or down.
 * KEY: Root note of the scale, either under CV or panel control. The CV input overrides the control.
 * SCALE: Scale, either under CV or panel control. The CV input overrides the control. In order of appearance:
-	* Chromatic,
-	* Ionian a.k.a. Major
-	* Dorian
-	* Phrygian
-	* Lydian
-	* Mixolydian
-	* Aeolian a.k.a. (Natural) Minor
-	* Locrian 
-	* Major Pentonic 
-	* Minor Pentatonic
-	* Harmonic Minor
-	* Blues
+	* C: Chromatic,
+	* Io: Ionian a.k.a. Major
+	* Do: Dorian
+	* Ph: Phrygian
+	* Ly: Lydian
+	* Mi: Mixolydian
+	* Ae: Aeolian a.k.a. (Natural) Minor
+	* Lo: Locrian 
+	* 5M: Major Pentonic 
+	* 5m: Minor Pentatonic
+	* Hm: Harmonic Minor
+	* B: Blues
 
 ## Scale Quantizer
 
@@ -31,18 +31,18 @@ The original AH quantizer.
 * V/OCT: Input pitch, in 1V/OCT
 * KEY: Root note of the scale
 * SCALE: Scale; In order of appearance:
-	* Chromatic,
-	* Ionian a.k.a. Major
-	* Dorian
-	* Phrygian
-	* Lydian
-	* Mixolydian
-	* Aeolian a.k.a. (Natural) Minor
-	* Locrian 
-	* Major Pentonic 
-	* Minor Pentatonic
-	* Harmonic Minor
-	* Blues
+	* C: Chromatic,
+	* Io: Ionian a.k.a. Major
+	* Do: Dorian
+	* Ph: Phrygian
+	* Ly: Lydian
+	* Mi: Mixolydian
+	* Ae: Aeolian a.k.a. (Natural) Minor
+	* Lo: Locrian 
+	* 5M: Major Pentonic 
+	* 5m: Minor Pentatonic
+	* Hm: Harmonic Minor
+	* B Blues
 * TRIG: Gate fired when the quantized pitch changes
 * OUT: Quantised note (1V/OCT)
 * Top row of outputs: Gates triggered according to the scale degree of the note quantised
