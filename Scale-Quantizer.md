@@ -1,5 +1,7 @@
 Scared by the anarchy of unconstrained tone? Want to come back to that familiar octave of your youth? Here at Amalgamated Harmonics, our engineers and scientists provide the best possible set of semitones, fresh from the laboratory.
 
+These modules work great with the Fifths and Fourths module!
+
 ## Scale Quantizer Mk. II
 
 Second generation quantizer, designed for situations where there are many independent pitches which you want to quantize using the same root note/scale.
