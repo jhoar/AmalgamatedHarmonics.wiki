@@ -4,8 +4,8 @@ Many musicians work hard to perfect their timing, but here at Amalgamated Harmon
 
 The Imperfect module has two main functions
 
-1. It transforms trigger signals into gates, with user-defined delay of the onset of the gate and of the gate length. It can randomise the length of the delay and gate with a controllable spread.
-2. It can act as a clock divider.
+1. It transforms trigger signals into gates, with: user-defined delay to start of the gate and control over the gate length. It can randomise the length of the delay and gate with a controllable spread.
+2. It is a clock divider.
 
 ## Channels
 
