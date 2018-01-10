@@ -9,7 +9,7 @@ The Imperfect module has two main functions
 
 The module has a 8 independent channels. The inputs are normalled (going downwards), so that a signal from an input is passed down to empty inputs and processed in each channel where is an output is active. This means that a single input can have multiple independently-set outputs.
 
-For an trigger channel; the user can set the delay length which controls the delay between the input trigger and the onset of the gate. This delay can be modulated by the Spread (SPR) control; the module randomly changes the delay length and the spread control determines the magnitude of the randomness; specifically a Gaussian random number is generated and clamped to the -2..2 range. This number is scaled according to the SPR control, so with the SPR control set all the way to the left, the spread is zero and therefore delay length is not modified. There is a minimum delay length of zero; so triggers cannot be sent back in time...
+For an trigger channel; the user can set the delay length which controls the delay between the input trigger and the onset of the gate. This delay can be modulated by the Spread (SPR) control; the module randomly changes the delay length and the spread control determines the magnitude of the randomness; specifically a Gaussian random number is generated and clamped to the -2 to 2 range. This number is scaled according to the SPR control, so with the SPR control set all the way to the left, the spread is zero and therefore delay length is not modified. There is a minimum delay length of zero; so triggers cannot be sent back in time...
 
 The gate length is controlled in an identical way to the delay length. There is a positive minimum gate length, so every trigger should produce a gate.
 
