@@ -1,4 +1,4 @@
-Many musicians work hard to perfect their timing, but here
+Many musicians work hard to perfect their timing, but here at Amalgamated Harmonics we want to break free of such outmoded concepts.
 
 ## Imperfect
 
