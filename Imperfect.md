@@ -13,6 +13,8 @@ The module has a 8 independent channels. The inputs are normalled (going downwar
 
 The delay and gate controls are log-scaled, not linear scaled, so it is much more sensitive at the beginning of the sweep from the left where fine control of small values is probably helpful.
 
+The light in the OUT section will show red during the delay phase and green during the gate phase.
+
 ## Delay
 
 For an trigger channel; the user can set the delay length which controls the delay between the input trigger and the onset of the gate. This delay can be modulated by the Spread (SPR) control; the module randomly changes the delay length and the spread control determines the magnitude of the randomness; specifically a Gaussian random number is generated and clamped to the -2 to 2 range. This number is scaled according to the SPR control, so with the SPR control set all the way to the left, the spread is zero and therefore delay length is not modified. There is a minimum delay length of zero; so triggers cannot be sent back in time...
