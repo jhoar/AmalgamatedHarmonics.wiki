@@ -1,7 +1,5 @@
 Many musicians work hard to perfect their timing, but here at Amalgamated Harmonics we want to break free of such outmoded concepts.
 
-## Imperfect
-
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/imperfect.jpg|alt=Imperfect]]
 
 The Imperfect module has two main functions
