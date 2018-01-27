@@ -6,4 +6,5 @@ We offer several modules:
 * [[Arpeggiator]], a multi-input arpeggiator
 * [[Progress]], a chord sequencer
 * [[Fifths and Fourths]], an implementation of the Circle of Fifths intended to work with Progress and Scale Quantizer
+* [[Imperfect]], a trigger-to-gate and clock divider module.
 
