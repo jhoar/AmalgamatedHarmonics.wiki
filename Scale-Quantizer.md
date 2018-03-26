@@ -8,12 +8,12 @@ Second generation quantizer, designed for situations where there are many indepe
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/quant2.jpg|alt=Scale Quantizer Mk 2]]
 
-* Top row of input and outputs. Independent inputs and corresponding quantized outputs. 
-** IN V/OCT: Input pitch 
-** HOLD: When this input receives a trigger; the input pitch is held until a new trigger is received
-** OCTAVE: Shift the pitch of the output up to 3 whole octave, up or down.
-** OUT V/OCT: Quantized pitch
-** OUT TRIG: A trigger is fired on this output when the quantized output changes.
+* Top row of input and outputs. Independent inputs and corresponding quantized outputs. 	
+	* IN V/OCT: Input pitch 
+	* HOLD: When this input receives a trigger; the input pitch is held until a new trigger is received
+	* OCTAVE: Shift the pitch of the output up to 3 whole octave, up or down.
+	* OUT V/OCT: Quantized pitch
+	* OUT TRIG: A trigger is fired on this output when the quantized output changes.
 * KEY: Root note of the scale, either under CV or panel control. The CV input overrides the control.
 * SCALE: Scale, either under CV or panel control. The CV input overrides the control. In order of appearance:
 	* C: Chromatic,
@@ -28,6 +28,7 @@ Second generation quantizer, designed for situations where there are many indepe
 	* 5m: Minor Pentatonic
 	* Hm: Harmonic Minor
 	* B: Blues
+* TRANS: Transpose the output pitch in semi-tones. This functions independently of the quantizer and scale selected
 
 ## Scale Quantizer
 
