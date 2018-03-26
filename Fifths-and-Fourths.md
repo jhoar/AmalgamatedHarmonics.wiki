@@ -7,3 +7,5 @@ The module has a ROOT and MODE input and dials, and output the ROOT and MODE to 
 The selected root note and module are displayed above; the base note in the circle of fifths is shown in red.
 
 At the top of the module are the ROTL (ROTate Left) and ROTR (ROTate Right) inputs; when the module receives an trigger on these inputs, the current position on the circle is moved left (anticlockwise) or right (clockwise) and the ROOT output changes accordingly. If a trigger in received in both the ROTL and ROTR inputs, the position is reset to the base position.
+
+The module can be switched in Chromatic mode through the right-button context menu. In this mode, the ROOT input is interpreted as the standard 1V/OCT.
