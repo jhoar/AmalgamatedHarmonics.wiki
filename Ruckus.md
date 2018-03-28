@@ -10,4 +10,4 @@ The two smaller knobs to the lower left and right are the Beat Shift and Probabi
 
 Buttons at the end of each row and column mute the respective output port.
 
-Ruckus is inspired by the excellent Trigger Riot by Tiptop audio which goes far beyond what Ruckus does. Mylar Melodies has a great video which demonstrates the potential of summed clock dividers [[https://www.youtube.com/watch?v=AjKLewx17iQ]]
+Ruckus is inspired by the excellent Trigger Riot by Tiptop Audio which goes far beyond what Ruckus does. Mylar Melodies has a great video which demonstrates the potential of summed clock dividers [[https://www.youtube.com/watch?v=AjKLewx17iQ]]
