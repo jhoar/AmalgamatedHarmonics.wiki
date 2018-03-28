@@ -9,4 +9,4 @@ COLOUR: White (counter-clockwise), pink (1/f, centre), Brownian (or red - 1/f^2,
 OUT: Sampled/slewed voltage
 NOISE: The raw noise signal
 
-The noise algorithm is from Bogaudio's Noise module, and the slew implementation from Befaco Slew Limiter, with identical rise/fall speeds.
+The noise algorithm is from Bogaudio's Noise module, and the slew implementation from the Befaco Slew Limiter, with identical rise/fall speeds.
