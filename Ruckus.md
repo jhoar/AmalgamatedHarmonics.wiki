@@ -1,1 +1,11 @@
-Coming Soon!
+Ruckus is a 
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/sln.jpg|alt=SLN]]
+
+The module is driven by a clock signal in the CLOCK input. The clock is reset on a trigger on the RESET input.
+
+Clock dividers are arranged in a 4 by 4 grid. The division is controlled by the large knob and the division displayed at the bottom of the module. Each column and row of the grid is summed and the resulting sequence of triggers is output in the port at the end of the row or column. The two smaller knobs to the lower left and right are the Beat Shift and Probability controls respectively. The Beat Shift control moves the trigger backwards or forwards in time with respect to the master clock. The Probability control controls the probability that the clock divider will emit a trigger when expected.
+
+Mutes at the end of each row and columm control the respective output port.
+
+Ruckus is inspired by the excellent Trigger Riot by Tiptop audio which goes far beyond what Ruckus does. Mylar Melodies has a great video which demonstrates the potential of summed clock dividers [[https://www.youtube.com/watch?v=AjKLewx17iQ]]
