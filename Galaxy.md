@@ -12,7 +12,7 @@ The pitches of the chord are output in the P1-P6 outputs. Since the chords outpu
 
 Release Notes:
 
-- Ignore the 'Scale' option. It's broken and will be removed in the next release.
+- Ignore the 'Scale' option. It's broken at the moment.
 - The next version will add an input to control the root note and also add control via a mode a la Fifths and Fourths.
 
 
