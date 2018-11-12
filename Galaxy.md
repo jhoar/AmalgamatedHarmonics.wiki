@@ -15,6 +15,6 @@ Release Notes:
 - This module is the quite likely to evolve a lot in the future. It is not quite obvious how to make it useful and musical but not be (too) predictable. 
 - Ignore the 'Scale' option. It's broken at the moment.
 - The next version will add an input to control the root note and also add control via a mode a la Fifths and Fourths.
-- At the moment the selection of inversions gives equal weight to all inversions, but probably will change to a 60/30/10 weighting (or 50/30/30 or whatever)
+- At the moment the selection of inversions gives equal weight to all inversions, but probably will change to a 60/30/10 weighting (or 50/30/20 or whatever)
 
 
