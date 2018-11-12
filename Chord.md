@@ -1,4 +1,4 @@
-D'acchord is a six voice paraphonic VCO. It uses the Befaco EvenVCO implementation from Fundamentals to provide chords. 
+D'acchord is a six voice VCO. It uses the Befaco EvenVCO implementation from Fundamentals to provide chords. 
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/chord.jpg|alt=D'acchord]]
 
