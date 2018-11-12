@@ -1,4 +1,4 @@
-Generative is a toolkit of functions intended to support generative music. It is an LFO, clock and random gate/trigger generator, noise generator and all that combined into a source of random voltages.
+Generative is a toolkit of functions intended to support generative music creation. It is an LFO, clock and random gate/trigger generator, noise generator and all that combined into a source of random voltages.
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/generative.jpg|alt=Generative]]
 
@@ -30,7 +30,7 @@ The middle section, 3rd and 4th rows, generates triggers and gates.
 
 The delay and gate phases will cause new triggers to be rejected, so if the clock rate is greater than the delay or gate time, new triggers will not have an effect!
 
-# Random voltage generation
+## Random voltage generation
 
 The third section (5th row) controls the sample and slew-limiting function. This is very similar to the way that SLN works
 
