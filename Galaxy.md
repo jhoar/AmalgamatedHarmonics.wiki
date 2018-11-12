@@ -12,6 +12,7 @@ The pitches of the chord are output in the P1-P6 outputs. Since the chords outpu
 
 Release Notes:
 
+- This module is the quite likely to evolve a lot in the future. It is not quite obvious how to make it useful and musical but not be (too) predictable. 
 - Ignore the 'Scale' option. It's broken at the moment.
 - The next version will add an input to control the root note and also add control via a mode a la Fifths and Fourths.
 
