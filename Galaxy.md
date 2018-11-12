@@ -10,7 +10,9 @@ The root note of the scale is selected by the ROOT dial; C is selected with the 
 
 The pitches of the chord are output in the P1-P6 outputs. Since the chords outputted by the module consist of 3 or 4 notes, the 'Repeat Note' context menu entry which allows the user to iterate through how the module treats the 'empty' outputs. The notes of the chord are repeated started from the root note of the chord, either an octave lower, the same octave, an octave higher or randomly choosing octaves.
 
-Ignore the 'Scale' option though. It's broken and will be removed in the next release.
+Release Notes:
 
+- Ignore the 'Scale' option. It's broken and will be removed in the next release.
+- The next version will add an input to control the root note and also add control via a mode a la Fifths and Fourths.
 
 
