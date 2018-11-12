@@ -1,1 +1,14 @@
-Details of D'acchord to go here
+D'acchord is a six voice paraphonic VCO. It uses the Befaco EvenVCO implementation from Fundamentals to provide chords. 
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/chord.jpg|alt=D'acchord]]
+
+The row of pitch inputs at the top provide the input frequencies to the oscillators. Each row of controls 
+
+* Waveform
+* Octave shifting the pitch up or down by 3 octaves
+* Detuning by up to 1 semi-tone
+* Pulse width and pulse width modulation
+
+The output is sent out through the L and R outputs. If just the L or R output is patched then everything goes through that output. If both L and R are patched; the 'odd numbered' signals go through L and the 'even numbered' signals go through R.
+
+This module is a good partner with modules such as Progress and Galaxy.
