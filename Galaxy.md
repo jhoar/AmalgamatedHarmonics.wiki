@@ -1,4 +1,4 @@
-Galaxy is a semi-random chord generator. The arms of the galaxy are chord qualities (i.e, Major, Minor, Major 7, etc) and the stars in each arm specific chords, starting with C close to the galactic centre and ascending chromatically to B at the edge of the galaxy.
+Galaxy is a semi-random chord generator. The arms of the galaxy are chord qualities (i.e, Major, Minor, Major 7, etc). The stars in each arm are specific chords, starting with C close to the galactic centre and ascending chromatically to B at the edge of the galaxy.
 
 This visualisation was inspired by a paper by Alexander Kachkaev et al ([[http://www.staff.city.ac.uk/~sa746/Kachkaev-et-al-2014-Visualising-Chord-Progressions.pdf]]).
 
@@ -15,5 +15,6 @@ Release Notes:
 - This module is the quite likely to evolve a lot in the future. It is not quite obvious how to make it useful and musical but not be (too) predictable. 
 - Ignore the 'Scale' option. It's broken at the moment.
 - The next version will add an input to control the root note and also add control via a mode a la Fifths and Fourths.
+- At the moment the selection of inversions gives equal weight to all inversions, but probably will change to a 60/30/10 weighting.
 
 
