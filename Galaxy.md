@@ -12,6 +12,8 @@ In 'in Key' mode, the root note of the scale is selected by the ROOT dial or by 
 
 The scale mode he scale is selected by the MODE dial or by CV; The module must be in the 'in Mode' modes, selectable from the context menu. Chords and chord qualities are selected from notes in that mode.
 
+The BAD control works in the 'in Key' and 'in Mode' settings, as the setting increases, so does the probability that a chord will be chosen outside the current key/mode setting. When in 'in Key' setting, the module could select a random chord and the LED will flash red. In 'in Mode' setting, the mode can select a chord from the underlying key of the  mode (flashing green) or a random chord (flashing red)
+
 Chord inversions are selected randomly, depending on the setting of the Allowed Inversion setting. There is a small chance on selecting the First, or First and Second inversions.
 
 The pitches of the chord are output in the P1-P6 outputs. Since the chords outputted by the module consist of 3 or 4 notes, the 'Repeat Note' context menu entry which allows the user to iterate through how the module treats the 'empty' outputs. The notes of the chord are repeated started from the root note of the chord, either an octave lower, the same octave, an octave higher or randomly choosing octaves.
