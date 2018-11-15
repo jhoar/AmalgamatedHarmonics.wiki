@@ -8,6 +8,7 @@ The row of pitch inputs at the top provide the input frequencies to the oscillat
 * Octave shifting the pitch up or down by 3 octaves
 * Detuning by up to 1 semi-tone
 * Pulse width and pulse width modulation
+* Signal attenuation
 
 The output is sent out through the L and R outputs. If just the L or R output is patched then everything goes through that output. If both L and R are patched; the 'odd numbered' signals go through L and the 'even numbered' signals go through R.
 
