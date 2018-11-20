@@ -14,7 +14,7 @@ The scale mode he scale is selected by the MODE dial or by CV; The module must b
 
 The BAD control works in the 'in Key' and 'in Mode' settings, as the setting increases, so does the probability that a chord will be chosen outside the current key/mode setting. When in 'in Key' setting, the module could select a random chord and the LED will flash red. In 'in Mode' setting, the mode can select a chord from the underlying key of the  mode (flashing green) or a random chord (flashing red).
 
-If a Major chord is selected in the 'In Mode' setting, there is a small chance that this chord will be substituted by a Maj7 or 7 chord with the same root note. Likewise a Minor chord can be substituted with a Min7 or 7 chord.
+If a Major chord is selected in the 'in Mode' setting, there is a small chance that this chord will be substituted by a Major 7 or Dominant 7 chord with the same root note. Likewise a Minor chord can be substituted with a Min7 or Dominant 7  chord.
 
 Chord inversions are selected randomly, depending on the setting of the Allowed Inversion setting. There is a small chance on selecting the First, or First and Second inversions.
 
