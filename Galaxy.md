@@ -2,7 +2,7 @@ Galaxy is a semi-random chord generator. The arms of the galaxy are chord qualit
 
 This visualisation was inspired by a paper by Alexander Kachkaev et al ([[http://www.staff.city.ac.uk/~sa746/Kachkaev-et-al-2014-Visualising-Chord-Progressions.pdf]]).
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/galaxy.jpg|alt=Progress]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/galaxy.jpg|alt=Galaxy]]
 
 The input at the centre of the galaxy receives a trigger; on triggering the currently selected chord moves around the galaxy accord to the mode selected from the 'Chord Selection' context menu.
 
@@ -10,7 +10,7 @@ In Random mode, the chord moves by up around the galaxy by up to 2 arms in eithe
 
 In 'in Key' mode, the root note of the scale is selected by the ROOT dial or by CV; C is selected with the dial turned to the far left, B at the far right. Chords are selected from notes in that key, but can have any chord quality.
 
-The scale mode he scale is selected by the MODE dial or by CV; The module must be in the 'in Mode' modes, selectable from the context menu. Chords and chord qualities are selected from notes in that mode.
+The scale mode the scale is selected by the MODE dial or by CV; The module must be in the 'in Mode' modes, selectable from the context menu. Chords and chord qualities are selected from notes in that mode.
 
 The BAD control works in the 'in Key' and 'in Mode' settings, as the setting increases, so does the probability that a chord will be chosen outside the current key/mode setting. When in 'in Key' setting, the module could select a random chord and the LED will flash red. In 'in Mode' setting, the mode can select a chord from the underlying key of the  mode (flashing green) or a random chord (flashing red).
 
