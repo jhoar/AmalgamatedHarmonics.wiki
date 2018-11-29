@@ -1,6 +1,6 @@
 Bombe is a semi-random chord generator and looper, continuing from Galaxy in the exploration of random but musical chord sequence generation.
 
-It is inspired by Tom Whitwell's Turing Machine Eurorack module.
+It is inspired by Tom Whitwell's Turing Machine Eurorack module, but separates the single control into two controls over probability and dissonance.
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/bombe.jpg|alt=Bombe]]
 
