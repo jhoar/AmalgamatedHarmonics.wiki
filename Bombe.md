@@ -6,7 +6,9 @@ Chord sequence length can be from 2 to 16 steps according to the LEN setting, an
 
 The X control determines the chance of the next chord in the loop changing. When the X control is at maximum, the loop is locked and the LED lights red. As the control decreases, the probability of the chord changing increases. If the chord is changes, the LED lights green.
 
-The Y control controls the dissonance of the chords selected.
+The input to the bottom left of the X control forces the sequence to be locked.
+
+The Y control controls the dissonance of the chords selected and has CV control.
 
 In Random mode, when the Y control is at its minimum, the chords are selected from the C Major (Ionian) scale. As the Y control increases so does that probability that the root note will be selected from outside the C Major Scale, and that the chord will be increasing dissonant compared the simple Major triad.
 
