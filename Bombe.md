@@ -1,5 +1,7 @@
 Bombe is a semi-random chord generator and looper, continuing from Galaxy in the exploration of random but musical chord sequence generation.
 
+It is inspired by Tom Whitwell's Turing Machine Eurorack module.
+
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/bombe.jpg|alt=Bombe]]
 
 Chord sequence length can be from 2 to 16 steps according to the LEN setting, and clocked in the CLK input.
