@@ -1,14 +1,14 @@
-Bombe is a semi-random chord generator and looper. 
+Bombe is a semi-random chord generator and looper, continuing from Galaxy in the exploration of random but musical chord sequence generation.
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/bombe.jpg|alt=Bombe]]
 
 Chord sequence length can be from 2 to 16 steps according to the LEN setting, and clocked in the CLK input.
 
-The X control determines the chance of the next chord in the loop changing. When the X control is at maximum, the loop is locked and the LED lights red. As the control decreases, the probability of the chord changing increases.
+The X control determines the chance of the next chord in the loop changing. When the X control is at maximum, the loop is locked and the LED lights red. As the control decreases, the probability of the chord changing increases. If the chord is changes, the LED lights green.
 
 The Y control controls the dissonance of the chords selected.
 
-In Random mode, when the Y control is at it's minimum, the chords are selected from the C Major (Ionian) scale. As the Y control increases so does that probability that the root note will be selected from outside the C Major Scale, and that the chord will be increasing dissonant compared the simple Major triad.
+In Random mode, when the Y control is at its minimum, the chords are selected from the C Major (Ionian) scale. As the Y control increases so does that probability that the root note will be selected from outside the C Major Scale, and that the chord will be increasing dissonant compared the simple Major triad.
 
 In Simple mode, the chords are selected from the key and mode selected by the dial or CV. As the Y control increases so does that probability that the chord will be a Major, Minor or Dominant seventh chord, or a diminished major or minor seventh. 
 
