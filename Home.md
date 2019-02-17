@@ -9,5 +9,6 @@ Welcome to the Amalgamated Harmonics; your one-stop shop for barely usable modul
 * [[SLN]], Slew-Limited Noise - a MODULE MASHUP of the Befaco Slew Limiter, Audible Instruments Utilities and Bogaudio Noise modules.
 * [[Generative]] An evolution of SLN - a toolkit of functions intended to support generative music creation.
 * [[D'acchord]] Six voice VCO based on the Befaco VCO implementation.
-* [[Galaxy]] Semi-random chord generation.
+* [[Galaxy]] A semi-random chord generation.
+* [[Bombe]] A semi-random shift-register chord generator and looper.
 
