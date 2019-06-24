@@ -1,3 +1,40 @@
+## Arp3.1
+
+Arp3.1 is one half of Arpeggiator Mk.II, generating arpeggios over a note sequence.
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/arp31.jpg|alt=Arp 3.1]]
+
+A sequence of 1V/Oct pitches are input to the CV polyphonic input.
+
+If no GATE input is provided, the module will select from the channels up the maximum number of channels set on the cable. If a polyphonic GATE input is provided the module will select from the channels with a positive voltage on the GATE input.
+
+The pitch will change when an trigger is received on the CLK input. The notes will be played in the order controlled by the ARP control. An offset into the sequence can be set by the OFFSET control.
+
+The current pitch is output on the OUT output, with a trigger on the GATE output on note change. When the note sequence is complete, a trigger is output on the EOC output.
+
+The 'Play last note' context menu option controls whether the LeftRight and RightLeft patterns repeat the last note (which should be the same as the first note of the next repetition)
+
+## Arp3.2
+
+Arp3.1 is the other half of Arpeggiator Mk.II, generating arpeggios from a root pitch.
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/arp32.jpg|alt=Arp 3.2]]
+
+A root 1V/Oct pitch is input on the IN input.
+
+The pitch will change when an trigger is received on the CLK input. 
+ 
+The SCL control determines the size of each step; semi-tones (Chromatic), Major or Minor scales. The LEN control defines maximum distance of the pattern from the root pitch.
+
+PATT controls the note pattern. Diverge starts at the root note and moves away to that note up to the LEN number of steps. Converge starts at LEN number of steps away from the root note and converges to the root pitch. The STEPS control the size of the intervals to transpose on each repetition. Zero gives no transpostion, just repeats the note. A positive value for STEPS means that for each step, the pitch will increase and a negative value will result that the pitch will decrease.
+
+* For the Diverge pattern, a positive STEPS value will mean that the pitch will increase from the root pitch, with a negative value the pitch will decrease
+* For the Converge pattern, a positive STEPS value will start the pattern at a lower pitch than the root pitch and converge toward to the root pitch. Conversely with a negative value the pattern will start at a higher pitch can converge downwards to the root pitch.
+* For the Return pattern, a positive STEPS value the pitch will increase and then decrease, and a negative STEPS value will start decreasing then increase.
+* Other patterns will ignore the SCL, STEPS and LEN controls.
+
+The current pitch is output on the OUT output, with a trigger on the GATE output on note change. When the note sequence is complete, a trigger is output on the EOC output.
+
 ## Arpeggiator Mk.II
 
 Taking into account none of the experience and lessons learned from Arpeggiator Mk.I, Amalgamated Harmonics presents the Mk.II Arpeggiator. This module work in a similar way to the MK.I version, but with even more opportunities to get confused:
@@ -14,7 +51,7 @@ Taking into account none of the experience and lessons learned from Arpeggiator 
 * When an arpeggio completes, a trigger is fired on the EOC output, and similarly when the whole sequence completes there is trigger on the EOS output. These triggers happen simultaneously with the last note of the arpeggio or sequence.
 * The LOCK button locks the pitch, arpeggio and pattern settings to the value in the current arpeggio, both within the running sequence and after. When unlocked the pitches will be scanned at the start of every cycle 
 
-The diaplay shows the current setup.
+The display shows the current setup.
 
 It is quite recommended to put the OUT output into the SCOPE module (or JW's Full Scope) to get an idea of what the module is actually doing.
 
