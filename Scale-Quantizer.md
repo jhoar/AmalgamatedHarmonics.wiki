@@ -53,5 +53,5 @@ The original AH quantizer.
 	* B Blues
 * TRIG: Gate fired when the quantized pitch changes
 * OUT: Quantised note (1V/OCT)
-* Top row of outputs: Gates triggered according to the scale degree of the note quantised
+* Top row of outputs: Gates triggered according to the interval of the note quantised with respect to the root note.
 
