@@ -1,4 +1,4 @@
-Ruckus is a trigger sequence using summed clock dividers as a novel way of sequencing modules.
+Ruckus is a trigger sequencer using summed clock dividers as a novel way of sequencing modules.
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Ruckus.png|alt=Ruckus]]
 
