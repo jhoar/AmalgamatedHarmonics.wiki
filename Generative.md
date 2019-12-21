@@ -1,6 +1,6 @@
 Generative is a toolkit of functions intended to support generative music creation. It is an LFO, clock and random gate/trigger generator, noise generator and all that combined into a source of random voltages.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/generative.jpg|alt=Generative]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Generative.png|alt=Generative]]
 
 ## Signal generation
 
