@@ -75,8 +75,8 @@ In summary:
 * P1 - P6: Input pitches; these will be scanned left to right and form the notes to be played in each cycle. Empty inputs are ignored
 * ARP: Arpeggio to play over the input pitches
 * PATT: Transposition pattern
-* T. SCL: Transposition scale semi-tones (Chromatic), Major or Minor scale
-* T. ST: Transposition steps; intervals to transpose on each repetition. Zero gives no transpostion, just repeats the arpeggio
+* P. SCL: Transposition scale semi-tones (Chromatic), Major or Minor scale
+* P. ST: Transposition steps; intervals to transpose on each repetition. Zero gives no transpostion, just repeats the arpeggio
 * LEN: Number of repetitions
 * CLK: Input clock for the arpeggio
 * TRIG: Input gate to trigger the sequence
