@@ -14,6 +14,8 @@ Welcome to the Amalgamated Harmonics; your one-stop shop for barely usable modul
 * [[Imp]], A single channel version of Imperfect, with multiple output gates.
 * [[PolyProbe]], Show polyphonic cable values.
 * [[PolyScope]], Plot polyphonic cable values.
+* [[PolyVolt]], Set polyphonic cable values optionally quantised.
+* [[PolyUtils]], a couple of utilities for manipulating polyphonic cabling, maybe more useful for development.
 * [[MuxDeMux]], a polyphonic cable multiplexer/de-multiplexer.
 
 
