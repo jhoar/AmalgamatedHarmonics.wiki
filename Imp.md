@@ -1,6 +1,6 @@
 Imp is a single channel version of Imperfect.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/imp.jpg|alt=Imp]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Imp.png|alt=Imp]]
 
 It takes an input clock and modulates it in the following ways
 
