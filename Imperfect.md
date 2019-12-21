@@ -2,7 +2,7 @@ Many musicians work hard to perfect their timing, but here at Amalgamated Harmon
 
 # Imperfect Mk.II
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/imperfect2.jpg|alt=Imperfect2]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Imperfect2.png|alt=Imperfect2]]
 
 The Imperfect module has two main functions
 
