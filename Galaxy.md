@@ -2,7 +2,7 @@ Galaxy is a semi-random chord generator. The arms of the galaxy are chord qualit
 
 This visualisation was inspired by a paper by Alexander Kachkaev et al ([[http://www.staff.city.ac.uk/~sa746/Kachkaev-et-al-2014-Visualising-Chord-Progressions.pdf]]).
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/galaxy.jpg|alt=Galaxy]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Galaxy.png|alt=Galaxy]]
 
 The input at the centre of the galaxy receives a trigger; on triggering the currently selected chord moves around the galaxy accord to the mode selected from the 'Chord Selection' context menu.
 
