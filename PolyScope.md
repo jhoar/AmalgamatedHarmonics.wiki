@@ -1,5 +1,8 @@
 PolyScope is polyphonic adaptation/simplification of the pre-version 1 Fundamental Scope module.
 
+
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/PolyScope.png|alt=PolyScope]]
+
 It takes a single polyphonic input and has controls for 
 
 * Scale: vertical scaling of the values
