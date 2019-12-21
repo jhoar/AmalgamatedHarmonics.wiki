@@ -68,7 +68,7 @@ The display shows the current setup.
 
 It is quite recommended to put the OUT output into the SCOPE module (or JW's Full Scope) to get an idea of what the module is actually doing.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/arp2.jpg|alt=Arpeggiator MK.II]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Arpeggiator2.png|alt=Arpeggiator MK.II]]
 
 In summary:
 
