@@ -1,5 +1,7 @@
 PolyProbe is a simple diagnostic tool for polyphonic cables.
 
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/PolyProbe.png|alt=PolyProbe]]
+
 It has two polyphonic inputs which only differ in the way that values are displayed.
 
 * CV just displays the value
