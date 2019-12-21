@@ -56,7 +56,7 @@ Taking into account none of the experience and lessons learned from Arpeggiator 
 * At the bottom there are 6 inputs which represent up to 6 pitches (1V/OCT) which will played in an arpeggio. If no input is provided, it will default to a single pitch at 0V. Otherwise, enpty inputs are ignored.
 * The Arpeggio to be played is controlled by the Arp control, set through either the dial or CV input. The different current selection is displayed on the control panel.
 * A arpeggio will cycle a number of times according to the LEN input, which can be controlled by the dial or CV input.
-* Each subsequent arpeggio after the first will be transposed. The transposition is controlled by the T.SCL control, which determines whether the transposition is in semi-tones, or intervals of the major or minor scale. The 'transposition size' is controlled by the controlled by the T. ST input, which can be positive (transposing up), negative (down), or zero (no transposition). There are different transposition patterns, controlled by the PATT control (CV or dial).
+* Each subsequent arpeggio after the first will be transposed. The transposition is controlled by the P .SCL control, which determines whether the transposition is in semi-tones, or intervals of the major or minor scale. The 'transposition size' is controlled by the controlled by the P. ST input, which can be positive (transposing up), negative (down), or zero (no transposition). There are different transposition patterns, controlled by the PATT control (CV or dial).
 * If only one pitch input is provided, then the PATT control is effectively a different type of arpeggio which the module can play, derived from a single pitch.
 * A sequence is triggered from a gate on the TRIG input. If the FIRE button is pressed, the sequence is triggered. If there is nothing connected to TRIG, the sequence free-runs, advanced by the CLK input
 * The sequence is... err... sequenced from the CLK input 
@@ -77,7 +77,7 @@ In summary:
 * PATT: Transposition pattern
 * P. SCL: Transposition scale semi-tones (Chromatic), Major or Minor scale
 * P. ST: Transposition steps; intervals to transpose on each repetition. Zero gives no transpostion, just repeats the arpeggio
-* LEN: Number of repetitions
+* P. LEN: Number of repetitions
 * CLK: Input clock for the arpeggio
 * TRIG: Input gate to trigger the sequence
 * FIRE: One-shot trigger of the sequence
