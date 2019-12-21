@@ -1,6 +1,6 @@
 Ruckus is a trigger sequence using summed clock dividers as a novel way of sequencing modules.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/ruckus.jpg|alt=Ruckus]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Ruckus.png|alt=Ruckus]]
 
 The module is driven by a clock signal in the CLOCK input. The internal clock is reset by a trigger on the RESET input.
 
