@@ -3,6 +3,7 @@ Welcome to the Amalgamated Harmonics; your one-stop shop for barely usable modul
 * [[Scale Quantizer]], a scale-aware quantizer with multiple input and outputs.
 * [[Arpeggiator]], a multi-input arpeggiator.
 * [[Progress]], a chord sequencer.
+* [[Progress2]], a more sophisticated version of the Progress chord sequencer.
 * [[Fifths and Fourths]], an implementation of the Circle of Fifths intended to work with Progress, Scale Quantizer and Galaxy.
 * [[Imperfect]], a trigger-to-gate and clock divider module.
 * [[Ruckus]], a trigger sequencer based on summed clock-dividers, inspired by the excellent Trigger Riot from Tiptop Audio.
