@@ -1,6 +1,6 @@
 ## Arp3.1
 
-Arp3.1 is one half of Arpeggiator Mk.II, generating arpeggios over a note sequence.
+Arp3.1 generates arpeggios over a note sequence.
 
 [[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Arp31.png|alt=Arp 3.1]]
 
@@ -11,6 +11,12 @@ If no GATE input is provided, the module will select from the channels up the ma
 The pitch will change when an trigger is received on the CLK input. The notes will be played in the order controlled by the ARP control. An offset into the sequence can be set by the OFFSET control.
 
 The current pitch is output on the OUT output, with a trigger on the GATE output on note change. When the note sequence is complete, a trigger is output on the EOC output.
+
+If a trigger is received on the RND input, two notes in the sequence are swapped. These could be previously played notes.
+
+If a positive voltage in present on the HOLD input, the current sequence is held and changes to the sequence type are ignored. Notes can still be randomized.
+
+If a negative voltage in present on the HOLD input, the current sequence is held, changes to the sequence type are ignored and randomization triggers are ignored.
 
 The 'Play last note' context menu option controls whether the LeftRight and RightLeft patterns repeat the last note (which should be the same as the first note of the next repetition)
 
@@ -34,6 +40,13 @@ PATT controls the note pattern. Diverge starts at the root note and moves away t
 * Other patterns will ignore the SCL, STEPS and LEN controls.
 
 The current pitch is output on the OUT output, with a trigger on the GATE output on note change. When the note sequence is complete, a trigger is output on the EOC output.
+
+If a trigger is received on the RND input, two notes in the pattern are swapped. These could be previously played notes.
+
+If a positive voltage in present on the HOLD input, the current pattern is held and changes to the pattern are ignored. Notes can still be randomized.
+
+If a negative voltage in present on the HOLD input, the current pattern is held, changes to the pattern are ignored and randomization triggers are ignored.
+
 
 ## Arpeggiator Mk.II
 
