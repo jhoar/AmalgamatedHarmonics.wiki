@@ -6,7 +6,7 @@ These modules work great with the Fifths and Fourths module!
 
 Second generation quantizer, designed for situations where there are many independent pitches which you want to quantize using the same root note/scale.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/quant2.jpg|alt=Scale Quantizer Mk 2]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/ScaleQuantizer2.png|alt=Scale Quantizer Mk 2]]
 
 * Top row of input and outputs. Independent inputs and corresponding quantized outputs. 	
 	* IN V/OCT: Input pitch 
@@ -34,7 +34,7 @@ Second generation quantizer, designed for situations where there are many indepe
 
 The original AH quantizer. 
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/quant1.jpg|alt=Scale Quantizer Mk 1]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/ScaleQuantizer.png|alt=Scale Quantizer Mk 1]]
 
 * V/OCT: Input pitch, in 1V/OCT
 * KEY: Root note of the scale
