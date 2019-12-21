@@ -50,7 +50,7 @@ The original AH quantizer.
 	* 5M: Major Pentonic 
 	* 5m: Minor Pentatonic
 	* Hm: Harmonic Minor
-	* B Blues
+	* B: Blues
 * TRIG: Gate fired when the quantized pitch changes
 * OUT: Quantised note (1V/OCT)
 * Top row of outputs: Gates triggered according to the interval of the note quantised with respect to the root note.
