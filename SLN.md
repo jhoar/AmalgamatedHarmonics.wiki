@@ -1,6 +1,6 @@
 This module is a sampled noise source with variable rate slews between samples.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/sln.jpg|alt=SLN]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/SLN.png|alt=SLN]]
 
 - SAMPLE: Trigger to sample the noise source
 - IN: Inertia - the speed of the slewing between samples. Higher setting, slower the slewing
