@@ -1,6 +1,6 @@
 The Progress module is a chord sequencer. 
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/progress.jpg|alt=Progress]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Progress.png|alt=Progress]]
 
 It is derived from the SEQ3 sequencer, so many of the basic functions work identically to SEQ3. If you are not familiar with the way that SEQ3 works (unlikely), now it the time to find out, because I am not going to explain that her, rather focus on the new function of Progress.
 
