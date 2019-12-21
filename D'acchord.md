@@ -1,6 +1,6 @@
 D'acchord is a six voice VCO. It uses the Andrew Belt's EvenVCO implementation as the core VCO.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/chord.jpg|alt=D'acchord]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Chord.png|alt=D'acchord]]
 
 The row of pitch inputs at the top provide the input frequencies to the oscillators. 
 * The first input is a polyphonic input which will feed the 6 channels. 
