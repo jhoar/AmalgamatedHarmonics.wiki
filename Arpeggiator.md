@@ -2,7 +2,7 @@
 
 Arp3.1 is one half of Arpeggiator Mk.II, generating arpeggios over a note sequence.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/arp31.jpg|alt=Arp 3.1]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Arp31.png|alt=Arp 3.1]]
 
 A sequence of 1V/Oct pitches are input to the CV polyphonic input.
 
@@ -18,7 +18,7 @@ The 'Play last note' context menu option controls whether the LeftRight and Righ
 
 Arp3.1 is the other half of Arpeggiator Mk.II, generating arpeggios from a root pitch.
 
-[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/arp32.jpg|alt=Arp 3.2]]
+[[https://github.com/jhoar/AmalgamatedHarmonics/blob/master/doc/Arp32.png|alt=Arp 3.2]]
 
 A root 1V/Oct pitch is input on the IN input.
 
